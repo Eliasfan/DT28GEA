@@ -1,9 +1,31 @@
-// Laboration 1 - Min, max and average 
-// Implement your solution here
-
 #include <iostream>
+using namespace std;
 
-int main() {
-    std::cout << "Implementera din lösning här."<<std::endl;
-    return 0;
+int main(){
+    int value;
+    int count = 0;
+    int max;
+    int min;
+    float sum = 0;
+
+    cout << "Vänligen skriv in dina önskade värden: \n"; // Ouput av text 
+    while (cin >> value){ //Inläsning av data. 
+        count += 1; //Beräkning av antalet iterationer för loopen
+        sum +=value; // Uppdaterar summan, så summan blir summan + nya värdet.
+        if (count == 1){ // Fail safe om vi bara tar in ett värde.
+            max = value;
+            min = value;
+        }
+        if (value >  max ){ 
+            max = value; // Om "value" är större än nuvarande max värde ger vi max värdet
+        }
+        if(value < min){ // Om "value" är mindre än nuvarande min värde ger vi min värdet
+            min = value;
+        }
+    }
+    float medelvärde = (sum)/(count);  //Räknar ut medelvärdet genom att ta den totala summan genom iterationerna som loopen har gått
+        cout << "Ditt maxvärde är: " << max << "\n";
+        cout << "Ditt minimumvärde är: " << min << "\n";
+        cout << "Ditt medelvärde är: " << medelvärde<< "\n";
+return 0;
 }

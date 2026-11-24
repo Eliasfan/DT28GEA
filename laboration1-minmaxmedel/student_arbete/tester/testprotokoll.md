@@ -96,11 +96,10 @@ När de små testerna är godkända kör du:
 Dokumentera programmets resultat:
 
 **Minimum:**
-
+-8
 **Maximum:**
-
+991
 **Medelvärde:**
-
+489.153
 ## Kort slutsats
-
-Skriv 1-3 meningar om vad dina tester ger dig för anledning att tro om programmets korrekthet.
+Det är väl rimligt att anta att programmet fungerar korrekt eftersom att vi har gjort fyra tester. Dessa tester innehåller de fall som känns rimliga i labben, alltså inte  de specialfall som kan uppstå som tex e, pi eller komplexa tal. 

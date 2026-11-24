@@ -1,5 +1,2 @@
-
-# Skapa projektets/laborationens Makefile här.
-
-# Använd exemplen i föreläsningsanteckningarna som stöd, men anpassa
-# Makefile-filen till projektets/laborationens katalogstruktur och källfiler.
+labb1.exe: src/main.cpp
+	g++ -o labb1.exe src/main.cpp

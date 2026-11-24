@@ -2,10 +2,10 @@
 using namespace std;
 
 int main(){
-    int value;
-    int count = 0;
-    int max;
-    int min;
+    float value;
+    float count = 0;
+    float max;
+    float min;
     float sum = 0;
 
     cout << "Vänligen skriv in dina önskade värden: \n"; // Ouput av text 

@@ -13,10 +13,15 @@ int main() {
     std::string personnummer;
     std::string adress;
     while(std::getline(myfile, namn)){
+        int a;
+        a = namn.find(' ');
+        std::string fornamn = namn.substr(0, a);
+        std::string efternamn = namn.substr(a + 1);
+
         std::getline(myfile, personnummer);
         std::getline(myfile, adress);
-        std::cout << namn << "\n";
-        
+        std::cout << efternamn;"," fornamn  << "\n";
+        //std::cout << namn << "\n";
     }
     return 0;
 }

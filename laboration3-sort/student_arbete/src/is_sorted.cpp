@@ -1,5 +1,10 @@
 #include "is_sorted.h"
+#include <fstream>
+#include <iostream>
+#include <string>
+using namespace std;
 
-/*
- is_sorted function definition here
-*/
+int main(){
+     ifstream myfile("data/A.txt");
+
+}

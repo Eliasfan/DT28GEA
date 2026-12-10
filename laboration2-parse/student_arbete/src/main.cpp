@@ -1,33 +1,39 @@
 #include <fstream>
 #include <iostream>
 #include <string>
-// std::namespace std;
+using namespace std;
+
+
 int main() {
-    std::ifstream myfile("data/names.txt");
-    if (!myfile.is_open()) {
+        ofstream outputFile("data/Names_gender_output.txt");
+        ifstream myfile("data/names.txt");
+    if (myfile.is_open() == false) {
         std::cout << "Could not open file\n";
         return 1;
     }
+      if (outputFile.is_open() == false) {
+        std::cout << "Could not open file\n";
+        return 1;
+    }
+            string fullnamn;
+            string personnummer;
+            string adress;
+    while(getline(myfile, fullnamn)){
+            getline(myfile, personnummer);
+            getline(myfile, adress);
+        int a = fullnamn.find(' ');
+        int b = fullnamn.find_last_of(' ');
+            string fornamn = fullnamn.substr(0, a);
+            string efternamn = fullnamn.substr(b + 1);    
+            string gender = personnummer.substr(8, 1);
 
-    std::string fullnamn;
-    std::string personnummer;
-    std::string adress;
-
-    while(std::getline(myfile, fullnamn)){
-        std::getline(myfile, personnummer);
-        std::getline(myfile, adress);
-        int a;
-        a = fullnamn.find(' ');
-        std::string fornamn = fullnamn.substr(0, a);
-        std::string efternamn = fullnamn.substr(a + 1);    
-        std::string kon = personnummer.substr(8, 1);
-        int konint = std::stoi(kon);
-        std::cout << efternamn << ", " << fornamn << "\n";
-        if (konint % 2 == 0){
-            std::cout << "[K]";
+                outputFile << efternamn << ", " << fornamn << " ";
+        if (stoi(gender) % 2 == 0){
+                    outputFile << "[K]" "\n";
         } else{
-            std::cout << "[M]";
+                    outputFile << "[M]" "\n";
         }
+        outputFile << adress << "\n";
     }
     return 0;
 }
